@@ -4,44 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Support · Inkveil</title>
+<meta name="description" content="Help with Inkveil: installing and updating, importing books, reading aloud, Read with me, the web reader, translation, backups and privacy.">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <header class="top">
   <a class="brand" href="./"><img src="img/icon.png" alt="">Inkveil</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+  <nav aria-label="Site"><a href="./#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
 </header>
 </div>
-<main class="doc">
+<main class="doc" id="main">
 <h1>Support</h1>
 <p class="meta">Help, questions and bug reports</p>
 
 <h2>Contact</h2>
-<p>Open an issue at <a href="https://github.com/erevmoked-cyber/inkveil-site/issues">github.com/erevmoked-cyber/inkveil-site/issues</a>. Please include your device model, OS version and the file type you were opening. Never attach private documents or backup files.</p>
+<p>Email <a href="mailto:office@colordev.art">office@colordev.art</a> or open an issue at <a href="https://github.com/erevmoked-cyber/inkveil-site/issues">github.com/erevmoked-cyber/inkveil-site/issues</a>. Please include your phone model, its system version, the Inkveil version (shown on the app’s page in the App Store or Google Play) and what you were doing. Never attach private documents or backup files.</p>
 
-<h2 id="install-android">Installing on Android</h2>
-<ol>
-  <li>On your phone, open the <a href="./">home page</a> and tap <strong>Download for Android</strong>.</li>
-  <li>Open the downloaded <code>Inkveil.apk</code>. If Android asks, allow your browser to <em>install unknown apps</em> (Settings → Apps → your browser → Install unknown apps).</li>
-  <li>Tap <strong>Install</strong>. Requires Android 8 or newer.</li>
-</ol>
-<p>Updates are not automatic: download the latest version from this site to update. If you previously installed a test build, uninstall it first (export your books from <em>Library → Backup &amp; privacy</em> before you do).</p>
+<h2 id="install">Installing and updating</h2>
+<ul>
+  <li><strong>iPhone and iPad:</strong> get Inkveil from the <a href="https://apps.apple.com/app/id6849962641">App Store</a>.</li>
+  <li><strong>Android 8 or newer:</strong> get Inkveil from <a href="https://play.google.com/store/apps/details?id=art.colordev.inkveil">Google Play</a>.</li>
+</ul>
+<p>Updates arrive through the store like any other app.</p>
+<h3 id="install-android">I installed an earlier version from this website</h3>
+<p>The old direct download (<code>Inkveil.apk</code>) is no longer updated. To move to the Google Play version, first save your books: open each book, then <em>Library → Backup &amp; privacy → Export</em>. Uninstall the old app, install Inkveil from Google Play, and restore the exported files there.</p>
 
-<h2>Frequently asked questions</h2>
+<h2>Books and library</h2>
 <h3>Which files can I open?</h3>
-<p>EPUB, FB2, PDF with selectable text (up to 1,500 pages), DOCX, ODT, PPTX, ODP, XLSX, CSV, TSV, HTML, Markdown, SRT, VTT and TXT, up to 30 MB. Scanned PDFs need OCR first. DRM and password-protected files are not supported.</p>
+<p>EPUB, FB2, PDF, Word (DOCX), OpenDocument (ODT, ODP), PowerPoint (PPTX), Excel (XLSX), CSV, TSV, HTML, Markdown, SRT, VTT and plain text, comic archives (CBZ), photos of pages (JPG, PNG, WEBP, GIF, BMP) and ZIP folders of any of these — up to 30 MB each. Scanned PDFs and photos are read with text recognition on your phone. DRM-protected and password-protected files are not supported.</p>
 <h3>Where are my books and notes stored?</h3>
-<p>Only on your device. They are deleted if you clear the app’s data or uninstall it, so use <em>Library → Backup &amp; privacy</em> to export each book before switching phones.</p>
+<p>Only on your phone. They are deleted if you clear the app’s data or uninstall it, so export your books before switching phones: <em>Library → Backup &amp; privacy</em>.</p>
 <h3>How do I restore a backup?</h3>
-<p>Open the library, choose restore and pick the exported JSON file. Restoring creates a separate copy and never overwrites an existing book.</p>
+<p>In <em>Library → Backup &amp; privacy</em>, choose to restore and pick the exported file. Restoring adds a separate copy and never overwrites a book you already have.</p>
 <h3>How do I delete a book?</h3>
-<p>In the library, tap the remove control next to the title. Its text, highlights and notes are deleted.</p>
+<p>Tap <strong>…</strong> next to the book and choose <em>Move to bin</em>. You can undo right away, restore it later from the recycle bin, or delete it forever from there.</p>
+
+<h2>Listening and Read with me</h2>
+<h3>How do I get a more natural voice?</h3>
+<p>Tap the headphones, open the player and choose <em>Natural voices</em>. You can also install better voices in your phone’s text-to-speech settings — on iPhone: <em>Settings → Accessibility → Spoken Content → Voices</em>.</p>
+<h3>Read with me does not follow me</h3>
+<p>Read with me needs the microphone (and on iPhone, speech recognition) permission. If you refused it, allow it in your phone’s settings for Inkveil. Read clearly at a normal pace in a quiet room; background music makes it harder to hear you.</p>
+
+<h2>The web reader</h2>
+<h3>A page looks empty or incomplete</h3>
+<p>Some sites build their text with scripts or require a sign-in, and Inkveil does not run page scripts. Switch from <em>Read</em> to <em>Browse</em> to see more of the page, or try the same article on another site.</p>
+<h3>What does Translate send?</h3>
+<p>Only after you agree the first time, the text of the open page is sent to Google Translate. Nothing from your library is ever sent. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Reading comfort</h2>
 <h3>Why does the screen not get darker than the system minimum?</h3>
-<p>Try <em>Extra dim</em> under <em>Aa</em> — it darkens the page beyond the system brightness. Night paper with extra dim at 20% works well in bed.</p>
-<h3>Does Inkveil need internet?</h3>
-<p>No. Everything works offline. Only the optional Translate button opens Google Translate, which needs a connection.</p>
+<p>Try <em>Extra dim</em> under <em>Aa</em> — it darkens the page beyond the system brightness. Night paper with extra dim works well in bed.</p>
+<h3>Does Inkveil need the internet?</h3>
+<p>No. Your books, reading aloud, notes and text recognition work offline. Only the web reader, page translation and the optional natural-voice download need a connection.</p>
 </main>
 <div class="wrap"><footer><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></footer></div>
 </body>
