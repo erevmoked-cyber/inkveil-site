@@ -16,28 +16,43 @@
 </div>
 <main class="doc">
 <h1>Privacy policy</h1>
-<p class="meta">Effective 21 December 2026 (version 2.1) · Applies to the Inkveil app for Android and iOS</p>
+<p class="meta">Effective [publication date] (version 3.1) · Applies to the Inkveil app for Android and iOS. Sections marked “3.1 and later” describe features that are not in earlier versions.</p>
 
 <h2>Summary</h2>
 <p>Inkveil does not collect, store on our servers, share or sell any personal data. The app has no account system, advertising SDK, analytics or crash-reporting service. We do not receive the documents you read or anything you write in the app.</p>
+<p>A few optional features connect to services run by others, and only when you use them: the web reader connects to the websites you open, page translation sends page text to Google Translate, and Read with me uses your phone’s speech recognition service. Each one asks for your consent the first time. They are described below.</p>
 
 <h2>What the app stores on your device</h2>
-<p>When you import a file, Inkveil creates a text-only reading copy on your device. The app also stores titles, reading positions, highlights, bookmarks, notes and preferences in its local storage. This data never leaves your device unless you export it yourself.</p>
+<p>When you import a file, Inkveil creates a text-only reading copy on your device. From version 3.1, text inside pictures (photos of pages, comics, scanned PDF pages, pictures in EPUB books and on web pages) is recognized on your device by a text-recognition engine built into the app (Tesseract); pictures are not sent anywhere for this. The app also stores titles, reading positions, highlights, bookmarks, notes and preferences in its local storage. This data never leaves your device unless you export it yourself.</p>
 
 <h2>Permissions</h2>
-<p>On Android, Inkveil requests no storage, location, contacts, camera or microphone permission. The internet permission is used for one purpose only: downloading the optional Natural voices pack when you ask for it (see Read Aloud). Files are opened only through the system document picker, which grants access to the single file you choose. On iOS, files are opened through the system Files picker in the same way.</p>
+<p>On Android, Inkveil requests no storage, location, contacts or camera permission. Files and photos are opened only through the system document picker, which grants access to the single file you choose. On iOS, files are opened through the system Files picker in the same way.</p>
+<p>The internet permission is used only for features you start yourself: downloading the optional Natural voices pack (see Read Aloud) and, from version 3.1, the web reader and page translation (see below).</p>
+<p>From version 3.1, Inkveil asks for the microphone permission (Android and iOS) and the speech recognition permission (iOS) only when you start Read with me, and uses them only while Read with me is on. You can refuse or withdraw them in your phone’s settings; the rest of the app works without them.</p>
 
 <h2>Read Aloud</h2>
 <p>Read Aloud uses the text-to-speech engine built into your device: Android’s system speech engine (for example Speech Services by Google) or Apple’s on-device voices on iOS. Inkveil sends the text being read only to that engine on your device. On Android, Inkveil uses only voices installed on the device and never selects a voice that needs a network connection. On iOS, all voices run on the device. Voices you download are managed by your device’s settings, not by Inkveil. The speech engine is a separate component provided by your device maker or by the engine you select, and its own privacy terms apply to it.</p>
-<p>Your listening position, audio bookmarks, sleep-timer and voice preferences, vocabulary notebook, listening history and daily listening time are stored only on your device, in the same local storage as your reading data. While you listen, the book title and chapter name appear in the system media controls (lock screen, notification, headphones and car displays) so you can control playback. Inkveil does not record audio and never uses the microphone.</p>
+<p>Your listening position, audio bookmarks, sleep-timer and voice preferences, vocabulary notebook, listening history and daily listening time are stored only on your device, in the same local storage as your reading data. While you listen, the book title and chapter name appear in the system media controls (lock screen, notification, headphones and car displays) so you can control playback. Read Aloud never uses the microphone.</p>
 <h3>Natural voices (optional)</h3>
 <p>You can download an optional pack of natural-sounding voices (about 145 MB). Nothing is downloaded unless you start it and confirm a notice. The pack is the Supertonic 3 model by Supertone, fetched over HTTPS from a fixed address on Hugging Face (huggingface.co), and Inkveil checks every file against a fixed SHA-256 fingerprint before using it. The download request is an ordinary web request: Hugging Face receives your IP address and the request itself, under <a href="https://huggingface.co/privacy">its own privacy policy</a>. Inkveil sends no book text, account, identifier or usage data with it. Once installed, the voices run entirely on your device through the open-source sherpa-onnx engine; the text being read never leaves the device. You can remove the pack at any time from the Voices section of the player. The voices are licensed under the OpenRAIL-M license, which forbids certain harmful uses; by using them you agree to those use restrictions.</p>
 <p>On Android, Read Aloud adds the “foreground service” and “media playback” permissions. They let narration continue with the screen locked and show playback controls in a notification. They give the app no access to your data.</p>
+<h3>Background sound (3.1 and later)</h3>
+<p>Rain, waves, fire and soft noise are generated on your device; nothing is downloaded. If you turn on “Keep music from other apps playing”, Inkveil only lets your music app keep playing and lowers it while the voice reads. Inkveil does not connect to, read from or control any music service or account.</p>
+
+<h2>Read with me (3.1 and later)</h2>
+<p>Read with me listens through the microphone while you read aloud, finds the words you said in the book, marks the word you reached and turns the page. Inkveil does not record, store or send audio itself, and keeps no transcript: the recognized words are used only to find your place and are then discarded.</p>
+<p>The voice is turned into words by your phone’s speech recognition service, not by Inkveil. On Android this is the system speech service (for example Speech Services by Google); Inkveil asks it to work offline when possible, but the service may send the audio to its provider’s servers. On iOS, Apple’s speech recognition runs on the device when your language supports it; otherwise the audio is sent to Apple. Those services’ own privacy terms apply: see <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. Inkveil explains this before the first use. Listening stops when you tap Stop, start Read Aloud or leave the app.</p>
+
+<h2>Web reader (3.1 and later)</h2>
+<p>You can open web pages and searches inside Inkveil. Nothing connects until you accept a notice the first time. Pages and their pictures are downloaded by the app directly from the websites you open, without cookies, and are shown as plain reading text without running their scripts or ads. As with any web request, those websites receive your IP address and the address you asked for, under their own policies. Searches go to DuckDuckGo (<a href="https://duckduckgo.com/privacy">privacy policy</a>). Nothing from your library is sent. Web bookmarks and pages you save are stored only on your device.</p>
 
 <h2>Language learning mode</h2>
 <p>On iOS 26 and later, translations shown in learning mode use Apple’s on-device Translation framework with language packs installed on your device; the text is not sent to Inkveil. On Android, and on earlier iOS versions, learning mode does not translate inside the app. Before Inkveil opens an online service for the first time, it asks for your explicit consent, and it never sends book text anywhere without it.</p>
 
-<h2>Optional translation</h2>
+<h2>Translating web pages (3.1 and later)</h2>
+<p>In the web reader, <em>Translate</em> shows the open page in another language. The first time, a notice tells you that the text of the page is sent to Google Translate, and nothing is sent unless you agree. After that, when you choose <em>Translate page</em>, the page’s text, headings, table cells, picture descriptions and text recognized in its pictures are sent over HTTPS to Google’s translation service (translate.googleapis.com) with the target language. Google receives that text and your IP address, under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Nothing from your library, no account and no identifier is sent. On Wikipedia, Inkveil also asks Wikipedia for the same article in the target language (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia privacy policy</a>). A translated page you listen to or save is stored only on your device.</p>
+
+<h2>Optional translation of a selection</h2>
 <p>Tapping a word checks a small glossary built into the app, offline. If you choose <em>Translate</em>, Inkveil opens Google Translate in your browser or the Google Translate app with the selected text (up to 500 characters) and target language in a link. Google, and the browser or app handling the link, can then receive that text, and the link may remain in your browser history. Avoid translating confidential text. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
 
 <h2>Exports and backups</h2>
@@ -51,11 +66,13 @@
 
 <h2>Data safety summary</h2>
 <ul>
-  <li>Data collected: none</li>
-  <li>Data shared with third parties: none (except text you explicitly send to Google Translate after consenting)</li>
+  <li>Data collected by us: none. We run no servers that receive your data.</li>
+  <li>Data shared with third parties, only when you use the feature and after consent: web page text you choose to translate (Google Translate); your voice while Read with me is on, processed by your phone’s speech service (Google on Android, Apple on iOS when not on the device); web requests to the sites you open and to DuckDuckGo for searches</li>
   <li>Read Aloud: text is processed only by the speech engine on your device, including the optional Natural voices</li>
+  <li>Text in pictures: recognized only on your device</li>
+  <li>Audio: never recorded or stored by Inkveil</li>
   <li>Tracking: none</li>
-  <li>Data encrypted in transit: yes — the only network request the app makes itself is the optional Natural voices download, over HTTPS, and it carries no personal data</li>
+  <li>Data encrypted in transit: yes — the app’s own requests use HTTPS (web addresses typed as http are opened over https)</li>
 </ul>
 
 <h2>Changes</h2>
