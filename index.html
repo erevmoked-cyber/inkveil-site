@@ -3,60 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Inkveil — a calm reader for your own books</title>
-<meta name="description" content="Inkveil is an offline reading app for Android and iPhone. Soft paper themes, warmth and dimming, highlights and notes, seven languages. No account, no ads, no tracking.">
-<meta property="og:title" content="Inkveil — a calm reader for your own books">
-<meta property="og:description" content="Read in soft light, highlight words and keep a notebook for every book. Offline, no account, no tracking.">
+<title>Inkveil — a calm reader that reads with you</title>
+<meta name="description" content="Inkveil is a calm reading app for Android and iPhone. Your own books on soft paper, natural reading aloud, a quiet web reader, text in pictures, page translation and Read with me. No account, no ads, no tracking.">
+<meta property="og:title" content="Inkveil — a calm reader that reads with you">
+<meta property="og:description" content="Your books and the web on soft paper. Listen, translate, or read aloud and let Inkveil follow your voice. No account, no ads, no tracking.">
 <meta property="og:image" content="img/icon.png">
+<meta name="theme-color" content="#fcf7eb">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <header class="top">
   <a class="brand" href="./"><img src="img/icon.png" alt="">Inkveil</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+  <nav aria-label="Site"><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 </header>
 
+<main id="main">
 <section class="hero">
-  <div>
-    <div class="eyebrow">Inkveil 2.0</div>
-    <h1>Read in soft light. Keep a notebook for every book.</h1>
-    <p class="lead">A quiet, offline reader for the books and documents you already own. Choose your paper, warmth and brightness, highlight a word, write a note, and pick up exactly where you left off.</p>
+  <div class="hero-text">
+    <div class="eyebrow">New in 3.1</div>
+    <h1>A calm reader that reads <em>with</em> you.</h1>
+    <p class="lead">Your own books and the open web, on soft paper. Listen in a natural voice, read the text inside pictures, translate a page — or read aloud yourself and let Inkveil follow along.</p>
     <div class="badges">
-      <a class="badge" href="https://github.com/erevmoked-cyber/inkveil-site/releases/latest/download/Inkveil.apk">Download for Android<small>APK · 2.1 MB · Android 8+</small></a>
-      <span class="badge soon">App Store<small>Coming soon</small></span>
+      <a class="badge" href="https://apps.apple.com/app/id6849962641">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
+        <span>Download on the<b>App Store</b></span></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=art.colordev.inkveil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8 13.6 12 4 21.2c-.4-.2-.6-.6-.6-1.1V3.9c0-.5.2-.9.6-1.1zm11 10.6 2.3 2.3-10.9 6.2 8.6-8.5zm3.7-3.2 2.4 1.4c.8.5.8 1.3 0 1.8l-2.4 1.4-2.6-2.6 2.6-2zM6.4 2.1l10.9 6.2-2.3 2.3-8.6-8.5z"/></svg>
+        <span>Get it on<b>Google Play</b></span></a>
     </div>
-    <p class="note">Free direct download. <a href="support.html#install-android">How to install</a> · Google Play coming later.</p>
+    <p class="note">Free · Android 8+ and iPhone · <span class="langs"><bdi lang="en">English</bdi> · <bdi lang="he">עברית</bdi> · <bdi lang="ar">العربية</bdi> · <bdi lang="ru">Русский</bdi> · <bdi lang="fr">Français</bdi> · <bdi lang="de">Deutsch</bdi> · <bdi lang="es">Español</bdi></span></p>
   </div>
-  <img class="phone" src="img/reading.jpg" alt="Inkveil showing the opening page of a story on ivory paper">
+
+  <div class="stage" aria-label="Inkveil on a phone">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="phone3d" id="phone">
+      <div class="edge" aria-hidden="true"></div>
+      <div class="body">
+        <span class="btn b1" aria-hidden="true"></span><span class="btn b2" aria-hidden="true"></span><span class="btn b3" aria-hidden="true"></span>
+        <div class="screen">
+          <img class="shot on" src="img/screen-reading.jpg" alt="A story on ivory paper in the Inkveil reading view" data-k="read">
+          <img class="shot" src="img/screen-listen.jpg" alt="Listening: the paragraph being read is highlighted and a small player sits at the bottom" data-k="listen" loading="lazy">
+          <img class="shot" src="img/screen-web.jpg" alt="The web reader showing an article as clean text with Listen, Save to library and Translate" data-k="web" loading="lazy">
+          <img class="shot" src="img/screen-library.jpg" alt="The library with Import, Paste text and Web, a continue-reading card and the book list" data-k="lib" loading="lazy">
+          <span class="status" aria-hidden="true"><b>9:41</b><i></i></span><span class="island" aria-hidden="true"></span>
+          <span class="sheen" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+    <div class="shadow" aria-hidden="true"></div>
+    <div class="picker" role="group" aria-label="Choose a screen">
+      <button type="button" data-k="read" aria-pressed="true">Read</button>
+      <button type="button" data-k="listen" aria-pressed="false">Listen</button>
+      <button type="button" data-k="web" aria-pressed="false">Web</button>
+      <button type="button" data-k="lib" aria-pressed="false">Library</button>
+      <button type="button" class="pause" id="pause" aria-pressed="false" aria-label="Pause the slideshow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+    </div>
+  </div>
 </section>
 
-<section class="features">
-  <div class="card"><h3>Paper &amp; light</h3><p>Ivory, sand, sage or night paper. Separate controls for brightness, extra dim, warmth, grain and contrast — plus font, spacing and margins.</p></div>
-  <div class="card"><h3>Bring your own books</h3><p>EPUB, FB2, text PDFs, Word, OpenDocument, PowerPoint, Excel, HTML, Markdown, subtitles and plain text become pages that fit your screen.</p></div>
-  <div class="card"><h3>Highlights &amp; notes</h3><p>Tap a word for the built-in glossary, mark passages, bookmark your place and keep notes. Export a book and its annotations any time.</p></div>
-  <div class="card"><h3>Seven languages</h3><p>English, Hebrew, Arabic, Russian, French, German and Spanish menus, with right-to-left page turns for Hebrew and Arabic.</p></div>
-  <div class="card"><h3>Offline by design</h3><p>No account, no ads, no analytics. The app has no internet permission on Android; your library lives only on your device.</p></div>
-  <div class="card"><h3>Optional translation</h3><p>Choose Translate to hand a selection to Google Translate in your browser — only when you ask for it.</p></div>
+<section class="strip" aria-label="Highlights">
+  <span>No account</span><span>No ads</span><span>No tracking</span><span>Works offline</span><span>Seven languages</span>
 </section>
 
-<section class="shots">
-  <figure><img src="img/reading.jpg" alt="Reading view" loading="lazy"><figcaption>Reading</figcaption></figure>
-  <figure><img src="img/lighting.jpg" alt="Paper and light settings" loading="lazy"><figcaption>Paper &amp; light</figcaption></figure>
-  <figure><img src="img/notebook.jpg" alt="Notebook with highlights and notes" loading="lazy"><figcaption>Notebook</figcaption></figure>
+<section class="features" id="features">
+  <h2 class="section-title">Everything for a quiet read</h2>
+  <div class="grid">
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></div>
+      <h3>Natural reading aloud</h3><p>Listen to any book with pauses that follow the story, dialogue that sounds like dialogue, and a highlight that follows the voice. Sleep timer and lock-screen controls included.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></div>
+      <h3>Read with me <span class="new">New</span></h3><p>Read aloud yourself and Inkveil follows your voice, marks where you are and turns the page. Nothing is recorded or kept.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <h3>A calm web reader <span class="new">New</span></h3><p>Open any page as clean text on your paper, with its pictures, tables and links. Listen to it, bookmark it or save it to your library.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><path d="M7 9h.01"/></svg></div>
+      <h3>Text in pictures <span class="new">New</span></h3><p>Signs, scans and captions inside pictures are recognized on your phone, so they are read aloud too — in books and on the web.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h8M8 3v2M5.5 5c1 3.5 3.5 6 6.5 7M10.5 5c-.8 3.6-3.2 6.5-6.5 8"/><path d="m12 21 4.5-10L21 21M13.5 18h6"/></svg></div>
+      <h3>Translate a page <span class="new">New</span></h3><p>Show a web page in your language with one tap, and listen to it. On Wikipedia, Inkveil offers the same article written in your language.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zm0 0A2 2 0 0 0 6 22h12"/><path d="M8 7h6M8 11h4"/></svg></div>
+      <h3>Bring your own books</h3><p>EPUB, PDF, Word, PowerPoint, Markdown, HTML, plain text and whole ZIP folders become pages that fit your screen, in a library with search and collections.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+      <h3>Paper &amp; light</h3><p>Ivory, sand, sage or night paper, with warmth, dimming, grain and contrast. Highlights, notes and a notebook for every book.</p></article>
+    <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+      <h3>Background sound</h3><p>Rain, waves, a fire or night sounds under the reading voice — or play music from your own music app while you read or listen.</p></article>
+  </div>
 </section>
 
 <section class="privacy-band">
-  <h2>Your books stay yours</h2>
-  <p>Inkveil does not collect, transmit or sell any personal data. Documents, highlights and notes are stored only on your device. Read the full <a href="privacy.html">privacy policy</a>.</p>
+  <div>
+    <h2>Your books stay yours</h2>
+    <p>No account, no ads, no analytics. Your library, highlights and notes live only on your phone. Inkveil goes online only for what you ask: opening a web page, and — after you agree — translating one. Read with me listens only while it is on and records nothing.</p>
+    <p><a href="privacy.html">Read the privacy policy</a></p>
+  </div>
 </section>
+</main>
 
 <footer>
   <a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html">Support</a>
-  <p>© 2026 Inkveil. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</p>
+  <p>© 2026 Inkveil. App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
 </footer>
 </div>
+<script>
+(()=>{
+ const phone=document.getElementById('phone'),stage=phone.parentElement,shots=[...phone.querySelectorAll('.shot')],
+  btns=[...document.querySelectorAll('.picker [data-k]')],pause=document.getElementById('pause'),
+  still=matchMedia('(prefers-reduced-motion: reduce)');
+ let i=0,timer=null,paused=still.matches;
+ const show=k=>{i=Math.max(0,shots.findIndex(s=>s.dataset.k===k));
+  shots.forEach((s,n)=>s.classList.toggle('on',n===i));btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)))};
+ const run=()=>{clearInterval(timer);timer=paused?null:setInterval(()=>show(shots[(i+1)%shots.length].dataset.k),4200)};
+ const setPaused=p=>{paused=p;pause.setAttribute('aria-pressed',String(p));pause.setAttribute('aria-label',p?'Play the slideshow':'Pause the slideshow');
+  pause.innerHTML=p?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';run()};
+ btns.forEach(b=>b.addEventListener('click',()=>{show(b.dataset.k);setPaused(true)}));
+ pause.addEventListener('click',()=>setPaused(!paused));
+ setPaused(paused);
+ if(still.matches)return;
+ /* the phone turns gently toward the pointer */
+ let raf=0;
+ stage.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{phone.style.setProperty('--ry',(-16+x*22).toFixed(1)+'deg');phone.style.setProperty('--rx',(6-y*12).toFixed(1)+'deg')})});
+ stage.addEventListener('pointerleave',()=>{phone.style.removeProperty('--ry');phone.style.removeProperty('--rx')});
+})();
+</script>
 </body>
 </html>
