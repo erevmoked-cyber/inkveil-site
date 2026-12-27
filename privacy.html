@@ -16,7 +16,7 @@
 </div>
 <main class="doc">
 <h1>Privacy policy</h1>
-<p class="meta">Effective 26 December 2026 (version 3.1) · Applies to the Inkveil app for Android and iOS. Sections marked “3.1 and later” describe features that are not in earlier versions.</p>
+<p class="meta">Effective 27 December 2026 (version 3.2) · Applies to the Inkveil app for Android and iOS. Sections marked “3.1 and later” or “3.2 and later” describe features that are not in earlier versions.</p>
 
 <h2>Summary</h2>
 <p>Inkveil does not collect, store on our servers, share or sell any personal data. The app has no account system, advertising SDK, analytics or crash-reporting service. We do not receive the documents you read or anything you write in the app.</p>
@@ -26,9 +26,14 @@
 <p>When you import a file, Inkveil creates a text-only reading copy on your device. From version 3.1, text inside pictures (photos of pages, comics, scanned PDF pages, pictures in EPUB books and on web pages) is recognized on your device by a text-recognition engine built into the app (Tesseract); pictures are not sent anywhere for this. The app also stores titles, reading positions, highlights, bookmarks, notes and preferences in its local storage. This data never leaves your device unless you export it yourself.</p>
 
 <h2>Permissions</h2>
-<p>On Android, Inkveil requests no storage, location, contacts or camera permission. Files and photos are opened only through the system document picker, which grants access to the single file you choose. On iOS, files are opened through the system Files picker in the same way.</p>
+<p>On Android, Inkveil requests no storage, location, contacts or camera permission. Files and photos are opened only through the system document picker, which grants access only to what you choose. On iOS, files are opened through the system Files picker in the same way.</p>
+<p>From version 3.2, <em>Scan a page</em> can use the camera, and only when you tap the camera button. On iPhone and iPad, iOS asks for your permission first; you can refuse or withdraw it in Settings and choose a photo instead. On Android, your phone’s own camera app takes the picture and hands it to Inkveil, so Inkveil needs no camera permission.</p>
 <p>The internet permission is used only for features you start yourself: downloading the optional Natural voices pack (see Read Aloud) and, from version 3.1, the web reader and page translation (see below).</p>
 <p>From version 3.1, Inkveil asks for the microphone permission (Android and iOS) and the speech recognition permission (iOS) only when you start Read with me, and uses them only while Read with me is on. You can refuse or withdraw them in your phone’s settings; the rest of the app works without them.</p>
+
+<h2>Scan a page (3.2 and later)</h2>
+<p>Scan a page turns a photo of a printed page into text. The photo is straightened and read on your device, and it is not sent to us or to anyone else. You check the text before anything is saved.</p>
+<p>When you save, Inkveil keeps the text and a small picture of the first page, which becomes the book’s cover. Both stay in the app’s storage on your device, and deleting the book deletes them. The full-size photos are not kept in your library. On Android, the last photo taken stays in the app’s private temporary storage until you take another one or start Inkveil again. On Android, your camera app may also keep its own copy, depending on your phone and its settings.</p>
 
 <h2>Read Aloud</h2>
 <p>Read Aloud uses the text-to-speech engine built into your device: Android’s system speech engine (for example Speech Services by Google) or Apple’s on-device voices on iOS. Inkveil sends the text being read only to that engine on your device. On Android, Inkveil uses only voices installed on the device and never selects a voice that needs a network connection. On iOS, all voices run on the device. Voices you download are managed by your device’s settings, not by Inkveil. The speech engine is a separate component provided by your device maker or by the engine you select, and its own privacy terms apply to it.</p>
@@ -69,7 +74,7 @@
   <li>Data collected by us: none. We run no servers that receive your data.</li>
   <li>Data shared with third parties, only when you use the feature and after consent: web page text you choose to translate (Google Translate); your voice while Read with me is on, processed by your phone’s speech service (Google on Android, Apple on iOS when not on the device); web requests to the sites you open and to DuckDuckGo for searches</li>
   <li>Read Aloud: text is processed only by the speech engine on your device, including the optional Natural voices</li>
-  <li>Text in pictures: recognized only on your device</li>
+  <li>Camera photos and text in pictures: read only on your device</li>
   <li>Audio: never recorded or stored by Inkveil</li>
   <li>Tracking: none</li>
   <li>Data encrypted in transit: yes — the app’s own requests use HTTPS (web addresses typed as http are opened over https)</li>
